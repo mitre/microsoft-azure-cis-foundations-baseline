@@ -4,7 +4,7 @@ maintainer: MITRE SAF Team
 copyright: MITRE SAF Team
 copyright_email: saf@groups.mitre.org
 license: Apache-2.0
-summary: "Inspec Validation Profile for Microsoft Azure Foundations CIS"
+summary: "InSpec profile with tests mapped to the CIS Microsoft Azure Foundations Benchmark"
 version: 1.1.1
 inspec_version: ">= 4.0"
 

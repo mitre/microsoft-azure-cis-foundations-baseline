@@ -1,6 +1,6 @@
 # microsoft-azure-cis-foundations-baseline
 
-InSpec Profile to validate the secure configuration of microsoft-azure-cis-foundations-baseline, against [CIS'](https://www.cisecurity.org/cis-benchmarks/) Microsoft Azure
+InSpec profile with tests mapped to the [CIS Microsoft Azure Foundations Benchmark](https://www.cisecurity.org/cis-benchmarks/). Note that the execution of this profile does not constitute a formal validation of any software system against any CIS Benchmark; for full validation, use [CIS SecureSuite](https://www.cisecurity.org/cis-securesuite).
 
 ## Getting Started  
 It is intended and recommended that InSpec run this profile from a __"runner"__ host (such as a DevOps orchestration server, an administrative management system, or a developer's workstation/laptop) against the target remotely over __ssh__.
